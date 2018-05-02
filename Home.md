@@ -7,3 +7,4 @@ Welcome to the ragtag wiki!
 * [Routes](https://github.com/vanillafrosty/ragtag/wiki/Routes)
 * [Sample State](https://github.com/vanillafrosty/ragtag/wiki/Sample-State)
 * [Schema](https://github.com/vanillafrosty/ragtag/wiki/Schema)
+
