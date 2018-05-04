@@ -48,6 +48,34 @@ hashtag_id      | integer   | not null, indexed
 
 ## Likes
 
+column name     | data type | details
+----------------|-----------|-----------------------
+id              | integer   | not null, primary key
+post_id         | integer   | not null, indexed
+user_id         | integer   | not null, indexed
 
 ## Follows
+
+column name     | data type | details
+----------------|-----------|-----------------------
+id              | integer   | not null, primary key
+follower_id     | integer   | not null, indexed
+followee_id     | integer   | not null, indexed
+
+## Tags
+
+column name     | data type | details
+----------------|-----------|-----------------------
+id              | integer   | not null, primary key
+name            | string    | not null, unique
+user_id         | integer   | not null, unique, indexed
+
+## Tags_Posts
+
+column name     | data type | details
+----------------|-----------|-----------------------
+id              | integer   | not null, primary key
+post_id         | integer   | not null, indexed
+tag_id          | integer   | not null, indexed
+
 
