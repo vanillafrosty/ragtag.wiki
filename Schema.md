@@ -13,6 +13,14 @@ session_token   | string    | not null, indexed, unique
 first_name      | string    | not null
 last_name       | string    | not null
 
+## Images
+
+column name     | data type | details
+----------------|-----------|-----------------------
+id              | integer   | not null, primary key
+image_url       | string    | not null
+
+
 ## Posts
 
 column name     | data type | details
