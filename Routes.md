@@ -1,7 +1,6 @@
 # Routes
 
 # Frontend Routes
----
 
 + `/login`
 + `/signup`
