@@ -1,4 +1,4 @@
-# React Component Hierarchy with Wireframes
+![](https://i.imgur.com/QoO5Kon.png)# React Component Hierarchy with Wireframes
 
 # NavBar
 Navbar
