@@ -1,4 +1,6 @@
 # React Component Hierarchy with Wireframes
+![session_container](https://i.imgur.com/Cf0fpCB.png)
+![profile_page](https://i.imgur.com/wJB3boi.png)
 ![feed_container](https://i.imgur.com/QoO5Kon.png)
 # NavBar
 Navbar
