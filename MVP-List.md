@@ -1,9 +1,10 @@
 # MVP List
-## Images
-## Likes
-## Commenting on images
-## Following & Photo feed
 
-## New account creation, login, and guest/demo login
-## Production README
-## Hosting on Heroku
+1. ## New account creation, login, and guest/demo login
+2. ## Commenting on images
+3. ## Likes
+4. ## Following & Photo feed
+5. ## Images
+6. ## Production README
+7. ## Hosting on Heroku
+
