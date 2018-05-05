@@ -18,15 +18,7 @@ last_name       | string    | not null
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-image_url       | string    | not null
-
-
-## Posts
-
-column name     | data type | details
-----------------|-----------|-----------------------
-id              | integer   | not null, primary key
-image_id        | integer   | not null, indexed
+img_url         | integer   | not null, indexed
 user_id         | integer   | not null, indexed
 body            | text      | 
 
@@ -35,7 +27,7 @@ body            | text      |
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-post_id         | integer   | not null, indexed
+image_id        | integer   | not null, indexed
 user_id         | integer   | not null, indexed
 body            | text      | not null
 
@@ -51,7 +43,7 @@ body            | text      | not null
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-post_id         | integer   | not null, indexed
+image_id         | integer   | not null, indexed
 hashtag_id      | integer   | not null, indexed
 
 ## Likes
@@ -59,7 +51,7 @@ hashtag_id      | integer   | not null, indexed
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-post_id         | integer   | not null, indexed
+image_id         | integer   | not null, indexed
 user_id         | integer   | not null, indexed
 
 ## Follows
@@ -83,7 +75,7 @@ user_id         | integer   | not null, unique, indexed
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-post_id         | integer   | not null, indexed
+image_id         | integer   | not null, indexed
 tag_id          | integer   | not null, indexed
 
 
