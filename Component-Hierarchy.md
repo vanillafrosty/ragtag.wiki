@@ -1,5 +1,5 @@
-![](https://i.imgur.com/QoO5Kon.png)# React Component Hierarchy with Wireframes
-
+# React Component Hierarchy with Wireframes
+![feed_container](https://i.imgur.com/QoO5Kon.png)
 # NavBar
 Navbar
 - Components
@@ -13,7 +13,7 @@ Navbar
 -- Session
 --- SessionPicContainer
 --- LoginContainer
-![adsf](https://i.imgur.com/3moKoF7.png)
+![explore_page](https://i.imgur.com/3moKoF7.png)
 
 
 -- App
