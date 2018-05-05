@@ -13,7 +13,7 @@ Navbar
 -- Session
 --- SessionPicContainer
 --- LoginContainer
-![](/home/dwu/github-repos/app-academy/fullstack_wireframes/Session.png)
+![](https://imgur.com/Cf0fpCB)
 
 
 -- App
