@@ -14,7 +14,7 @@
 + `POST /api/users` - sign up
 + `GET /api/users/:id` - user profile page
 
-### `images`
+### `posts`
 + `GET /api/posts` - returns relevant posts
 + `GET /api/posts/:id` - returns post
 + `POST /api/posts` - creates a post
