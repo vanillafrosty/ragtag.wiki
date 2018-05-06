@@ -50,12 +50,12 @@
 
 
 # New Post 
-* PicNewContainer
+* PostNewContainer
 
-![picnew_container](https://i.imgur.com/X8uth6U.png)
+![picnew_container](https://i.imgur.com/fd3swDp.png)
 
 
 # Individual Post
-* PicShowContainer
+* PostShowContainer
 
-![picshow_container](https://i.imgur.com/y0zqAjV.png)
+![picshow_container](https://i.imgur.com/GdwWEFm.png)
