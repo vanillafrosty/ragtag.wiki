@@ -10,9 +10,9 @@
 # NavBar
 Navbar
 * Components
- * LogoContainer + LogoButtons
--- SearchBarContainer
--- ButtonsContainer + Buttons (explore, activity, profile)
+* Bullet list
+    * Nested bullet
+        * Sub-nested bullet etc
 
 # MainPage
 - Components
