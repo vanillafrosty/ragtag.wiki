@@ -50,9 +50,9 @@
 
 
 # New Post 
-* PostNewContainer
+* PostFormContainer
 
-![picnew_container](https://i.imgur.com/fd3swDp.png)
+![picnew_container](https://i.imgur.com/98ndky8.png)
 
 
 # Individual Post
