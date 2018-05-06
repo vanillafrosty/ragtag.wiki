@@ -33,7 +33,7 @@
 * SidebarContainer
     * ProfilePicContainer
 
-![feed_container](https://i.imgur.com/tcFhg5P.png)
+![feed_container](https://i.imgur.com/0s6p59F.png)
 
 # Explore Page
 * NavbarContainer
