@@ -1,5 +1,5 @@
 # Sample State
-`
+```
 {
   entities: {
     chirps: {
@@ -58,4 +58,4 @@
   },
   session: { id: 57 }
 }
-`
+```
