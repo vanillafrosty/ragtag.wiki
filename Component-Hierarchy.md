@@ -1,10 +1,5 @@
 # React Component Hierarchy with Wireframes
 
-![profile_page](https://i.imgur.com/ZDF3YEn.png)
-![picshow_container](https://i.imgur.com/y0zqAjV.png)
-![picnew_container](https://i.imgur.com/X8uth6U.png)
-![explore_page](https://i.imgur.com/pTcsF4x.png)
-
 # Navbar
 * NavbarContainer
     * Logo and Title
@@ -39,3 +34,22 @@
     * ProfilePicContainer
 
 ![feed_container](https://i.imgur.com/tcFhg5P.png)
+
+# User Profile 
+* NavbarContainer
+* ProfileInfoContainer
+* PicLiteContainer
+
+![profile_page](https://i.imgur.com/ZDF3YEn.png)
+
+
+# New Post 
+* PicNewContainer
+
+![picnew_container](https://i.imgur.com/X8uth6U.png)
+
+
+# Individual Post
+* PicShowContainer
+
+![picshow_container](https://i.imgur.com/y0zqAjV.png)
