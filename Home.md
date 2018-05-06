@@ -1,4 +1,6 @@
-Welcome to the ragtag wiki!
+Welcome to the RagTag wiki!
+
+RagTag, an Instagram clone, is a social networking app that allows users to share photos that can be liked and commented on by other users. 
 
 # Ragtag Design Documents
 
