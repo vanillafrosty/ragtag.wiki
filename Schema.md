@@ -12,7 +12,7 @@ password_digest | string    | not null
 session_token   | string    | not null, indexed, unique
 email           | string    | not null, unique
 
-## Images
+## Posts
 
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -26,7 +26,7 @@ body            | text      |
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-image_id        | integer   | not null, indexed
+post_id         | integer   | not null, indexed
 user_id         | integer   | not null, indexed
 body            | text      | not null
 
@@ -42,7 +42,7 @@ body            | text      | not null
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-image_id         | integer   | not null, indexed
+post_id         | integer   | not null, indexed
 hashtag_id      | integer   | not null, indexed
 
 ## Likes
@@ -50,7 +50,7 @@ hashtag_id      | integer   | not null, indexed
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-image_id         | integer   | not null, indexed
+post_id         | integer   | not null, indexed
 user_id         | integer   | not null, indexed
 
 ## Follows
@@ -74,7 +74,7 @@ user_id         | integer   | not null, unique, indexed
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-image_id         | integer   | not null, indexed
+post_id         | integer   | not null, indexed
 tag_id          | integer   | not null, indexed
 
 
