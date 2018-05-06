@@ -10,7 +10,7 @@
 # NavBar
 Navbar
 * Components
-** LogoContainer + LogoButtons
+ * LogoContainer + LogoButtons
 -- SearchBarContainer
 -- ButtonsContainer + Buttons (explore, activity, profile)
 
