@@ -5,7 +5,8 @@
 
 # API Endpoints
 
-+ ## `sessions`
++ ### `session`
+
 
 # Frontend Routes
 
