@@ -9,8 +9,8 @@
 ![explore_page](https://i.imgur.com/pTcsF4x.png)
 # NavBar
 Navbar
-- Components
--- LogoContainer + LogoButtons
+* Components
+* * LogoContainer + LogoButtons
 -- SearchBarContainer
 -- ButtonsContainer + Buttons (explore, activity, profile)
 
