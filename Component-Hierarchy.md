@@ -35,6 +35,12 @@
 
 ![feed_container](https://i.imgur.com/tcFhg5P.png)
 
+# Explore Page
+* NavbarContainer
+* PicLiteContainer
+
+![explore_page](https://i.imgur.com/pTcsF4x.png)
+
 # User Profile 
 * NavbarContainer
 * ProfileInfoContainer
