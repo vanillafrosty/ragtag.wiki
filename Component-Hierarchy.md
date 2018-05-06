@@ -1,34 +1,41 @@
 # React Component Hierarchy with Wireframes
-![user_search](https://i.imgur.com/8TMzaBj.png)
-![session_container](https://i.imgur.com/M2ZJGZf.png)
+
 ![profile_page](https://i.imgur.com/ZDF3YEn.png)
 ![picshow_container](https://i.imgur.com/y0zqAjV.png)
 ![picnew_container](https://i.imgur.com/X8uth6U.png)
-![navbar_container](https://i.imgur.com/wRjuwQa.png)
-![feed_container](https://i.imgur.com/tcFhg5P.png)
 ![explore_page](https://i.imgur.com/pTcsF4x.png)
 
+# Navbar
+* NavbarContainer
+    * Logo and Title
+    * UserSearchContainer (if logged in)
+    * Log In / Sign Up (if logged out)
+    * Explore, Notifications, Profile (if logged in)
+
+![navbar_container](https://i.imgur.com/wRjuwQa.png)
+
+# Log in / Sign up form
+* NavbarContainer
+* SessionPicContainer
+* SessionFormContainer
+
+![session_container](https://i.imgur.com/QpDH1Tb.png)
 
 # User Search
 * UserSearchContainer
     * UserSearchItem
         * ProfilePicContainer
+
 ![user_search](https://i.imgur.com/8TMzaBj.png)
 
-# NavBar
-* Components
-* Bullet list
-    * Nested bullet
-        * Sub-nested bullet etc
+# User Feed (home page)
+* NavbarContainer
+* FeedContainer
+    * ImageContainer
+        * ProfilePicContainer
+        * PicContainer
+        * CommentsContainer
+* SidebarContainer
+    * ProfilePicContainer
 
-# MainPage
-- Components
-
--- Session
---- SessionPicContainer
---- LoginContainer
-
-
--- App
-
-
+![feed_container](https://i.imgur.com/tcFhg5P.png)
