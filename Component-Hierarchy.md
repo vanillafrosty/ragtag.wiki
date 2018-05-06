@@ -26,7 +26,7 @@
 # User Feed (home page)
 * NavbarContainer
 * FeedContainer
-    * ImageContainer
+    * PostContainer
         * ProfilePicContainer
         * PicContainer
         * CommentsContainer
@@ -37,16 +37,16 @@
 
 # Explore Page
 * NavbarContainer
-* PicLiteContainer
+* PostLiteContainer
 
-![explore_page](https://i.imgur.com/pTcsF4x.png)
+![explore_page](https://i.imgur.com/S1pSy6w.png)
 
 # User Profile 
 * NavbarContainer
 * ProfileInfoContainer
-* PicLiteContainer
+* PostLiteContainer
 
-![profile_page](https://i.imgur.com/ZDF3YEn.png)
+![profile_page](https://i.imgur.com/S5xh4Mt.png)
 
 
 # New Post 
