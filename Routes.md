@@ -12,6 +12,7 @@
 ### `users`
 + `GET /api/users` - returns the user information of posts feed and for the User Search feature
 + `POST /api/users` - sign up
++ `GET /api/users/:id` - user profile page
 
 ### `images`
 + `GET /api/posts` - returns relevant posts
@@ -21,12 +22,12 @@
 + `DELETE /api/posts/:id` - remove a post
 
 ### `likes`
-POST `/api/posts/:post_id/likes` - like a post
-DELETE `/api/posts/:post_id/likes` - unlike a post
++ POST `/api/posts/:post_id/likes` - like a post
++ DELETE `/api/posts/:post_id/likes` - unlike a post
 
 ### `comments`
-POST `/api/posts/:post_id/comments` - comment on a post
-DELETE `/api/posts/:post_id/comments` - delete a comment
++ POST `/api/posts/:post_id/comments` - comment on a post
++ DELETE `/api/posts/:post_id/comments` - delete a comment
 
 
 # Frontend Routes
