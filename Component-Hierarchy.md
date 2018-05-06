@@ -7,8 +7,15 @@
 ![navbar_container](https://i.imgur.com/wRjuwQa.png)
 ![feed_container](https://i.imgur.com/tcFhg5P.png)
 ![explore_page](https://i.imgur.com/pTcsF4x.png)
+
+
+# User Search
+* UserSearchContainer
+    * UserSearchItem
+        * ProfilePicContainer
+![user_search](https://i.imgur.com/8TMzaBj.png)
+
 # NavBar
-Navbar
 * Components
 * Bullet list
     * Nested bullet
