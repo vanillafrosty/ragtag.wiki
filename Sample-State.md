@@ -8,7 +8,7 @@
         body: "this is not a dance",
         user_id: 11,
         image_url: 'sample.com',
-        likes: 12,
+        likes: [55,96,12,44],
         // current_user_likes allows us to know whether to post or delete a user's like!
         current_user_likes: false
       },
@@ -17,7 +17,7 @@
         body: "bluebirds also like blue potatoes",
         user_id: 25,
         image_url: 'sample.com',
-        likes: 45,
+        likes: [155,706,12,44],
         current_user_likes: true
       },
       3: {
@@ -25,7 +25,7 @@
         body: "mayhaps I will sleep for the winter",
         user_id: 25,
         image_url: 'sample.com',
-        likes: 16,
+        likes: [2,999,1,444],
         current_user_likes: true
       }
     },
