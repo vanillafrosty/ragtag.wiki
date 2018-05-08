@@ -27,7 +27,7 @@
 
 ### `comments`
 + POST `/api/posts/:post_id/comments` - comment on a post
-+ DELETE `/api/posts/:post_id/comments` - delete a comment
++ DELETE `/api/comments/:comment_id` - delete a comment
 
 
 # Frontend Routes
