@@ -6,7 +6,7 @@
       1: {
         id: 1,
         body: "this is not a dance",
-        author_id: 11,
+        user_id: 11,
         likes: 12,
         // current_user_likes allows us to know whether to post or delete a user's like!
         current_user_likes: false
@@ -14,14 +14,14 @@
       2: {
         id: 2,
         body: "bluebirds also like blue potatoes",
-        author_id: 25,
+        user_id: 25,
         likes: 45,
         current_user_likes: true
       },
       3: {
         id: 3,
         body: "mayhaps I will sleep for the winter",
-        author_id: 25,
+        user_id: 25,
         likes: 16,
         current_user_likes: true
       }
@@ -30,21 +30,25 @@
       11: {
         id: 11,
         username: "blue_macaw",
+        bio: "hit me up, tried to link but i'm not a bio",
         img_url: "https://sample.jpg"
       }
       23: {
         id: 23,
         username: "blue_parakeet",
+        bio: "hit me up, tried to link but i'm not a bio",
         img_url: "https://sample.jpg"
       },
       25: {
         id: 25,
         username: "blue_toucan",
+        bio: "hit me up, tried to link but i'm not a bio",
         img_url: "https://sample.jpg"
       },
       57: {
         id: 57,
         username: "blue_hawk",
+        bio: "hit me up, tried to link but i'm not a bio",
         img_url: "https://sample.jpg"
       }
     }
