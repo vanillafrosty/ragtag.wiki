@@ -60,7 +60,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     postForm: ["Must include an image"],
   },
   session: { 
