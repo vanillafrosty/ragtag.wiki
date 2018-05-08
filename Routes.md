@@ -17,8 +17,8 @@
 ### `posts`
 * ### `likes`
 * ### `follows`
-*    `GET /api/posts` - returns relevant posts
-+    `GET /api/posts/:id` - returns post
+    * `GET /api/posts` - returns relevant posts
+    * `GET /api/posts/:id` - returns post
 + `POST /api/posts` - creates a post
 + `PATCH /api/posts/:id` - edit a post
 + `DELETE /api/posts/:id` - remove a post
