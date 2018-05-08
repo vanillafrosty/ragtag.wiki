@@ -61,7 +61,7 @@ id              | integer   | not null, primary key
 follower_id     | integer   | not null, indexed
 followee_id     | integer   | not null, indexed
 
-## Tags
+## Tags (DEPRECATED?)
 
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -69,7 +69,7 @@ id              | integer   | not null, primary key
 name            | string    | not null, unique
 user_id         | integer   | not null, unique, indexed
 
-## Tags_Posts
+## Tags_Posts (DEPRECATED?)
 
 column name     | data type | details
 ----------------|-----------|-----------------------
