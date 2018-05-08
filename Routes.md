@@ -16,9 +16,8 @@
 
 ### `posts`
 * #### `likes`
-    *
-    *
-* #### `follows`
+    * `POST /api/posts/:id/likes` - current user likes a post
+    * `DELETE /api/posts/:id/likes/:id` - current user unlikes a post
 * `GET /api/posts` - returns relevant posts
 * `GET /api/posts/:id` - returns post
 + `POST /api/posts` - creates a post
