@@ -10,6 +10,9 @@
 + `DELETE /api/session` - log out
 
 ### `users`
+* #### `follows`
+    * `POST /api/users/:id/follows` - current user follows a user
+    * `DELETE /api/users/:id/follows/:id` - current user unfollows a user
 + `GET /api/users` - returns the user information of posts feed and for the User Search feature
 + `POST /api/users` - sign up
 + `GET /api/users/:id` - user profile page
@@ -23,10 +26,6 @@
 + `POST /api/posts` - creates a post
 + `PATCH /api/posts/:id` - edit a post
 + `DELETE /api/posts/:id` - remove a post
-
-### `likes`
-+ POST `/api/posts/:post_id/likes` - like a post
-+ DELETE `/api/posts/:post_id/likes` - unlike a post
 
 ### `comments`
 + POST `/api/posts/:post_id/comments` - comment on a post
