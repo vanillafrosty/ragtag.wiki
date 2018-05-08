@@ -15,9 +15,9 @@
 + `GET /api/users/:id` - user profile page
 
 ### `posts`
-+ `likes`
-+ `follows`
-+    `GET /api/posts` - returns relevant posts
++ ### `likes`
++ ### `follows`
++        `GET /api/posts` - returns relevant posts
 +    `GET /api/posts/:id` - returns post
 + `POST /api/posts` - creates a post
 + `PATCH /api/posts/:id` - edit a post
