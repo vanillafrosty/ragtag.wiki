@@ -57,7 +57,7 @@
     }
   },
   ui: {
-    loading: true/false
+    modal: true/false
   },
   errors: {
     session: ["Incorrect username/password combination"],
