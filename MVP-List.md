@@ -7,7 +7,7 @@
 
 ## 2. Commenting on posts
 * Logged in users can comment on posts
-* Users can comment on a comment as well - a reply to a comment will **not** nest under its parent. Rather, it will show up under the parent comment, with a tag to the parent comment creator (`@{parent creator user}`)
+* Users **cannot** comment on a comment
 
 ## 3. Likes
 * Logged in users can 'like' posts and comments
